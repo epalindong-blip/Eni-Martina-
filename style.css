@@ -1,0 +1,151 @@
+/* ==========================================================================
+   GAYA UTAMA & VARIABEL MODERN
+   ========================================================================== */
+:root {
+    --primary-color: #6c5ce7;
+    --secondary-color: #00cec9;
+    --bg-light: #f9f9fc;
+    --text-dark: #2d3436;
+    --card-bg: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+/* NAVBAR STYLE */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo { font-size: 24px; font-weight: 700; }
+.logo span { color: var(--primary-color); }
+.nav-links { display: flex; list-style: none; gap: 30px; }
+.nav-links a { text-decoration: none; color: #666; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover, .nav-links a.active { color: var(--primary-color); }
+
+/* HERO / BIODATA STYLE */
+.hero {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 100px 8% 140px;
+    position: relative;
+}
+.hero-content { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.hero-text { flex: 1; }
+.highlight { color: var(--primary-color); }
+.academic-info {
+    margin: 15px 0;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 12px 20px;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    display: inline-block;
+}
+.academic-info p { margin: 4px 0; font-size: 15px; }
+.badge { background: var(--secondary-color); color: white; font-size: 11px; padding: 2px 8px; border-radius: 20px; }
+.hero-desc { margin-bottom: 25px; color: #555; }
+
+.hero-image .img-wrapper {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 8px solid white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.hero-image img { width: 100%; height: 100%; object-fit: cover; }
+
+/* BUTTONS */
+.btn { padding: 10px 24px; border-radius: 30px; text-decoration: none; display: inline-block; font-weight: 500; transition: 0.3s; }
+.btn-primary { background: var(--primary-color); color: #fff; }
+.btn-primary:hover { opacity: 0.9; }
+.btn-outline { border: 2px solid var(--primary-color); color: var(--primary-color); margin-left: 10px; }
+
+/* WAVE DIVIDER */
+.custom-shape-divider-bottom { position: absolute; bottom: 0; left: 0; width: 100%; overflow: hidden; line-height: 0; }
+.custom-shape-divider-bottom svg { position: relative; display: block; width: calc(100% + 1.3px); height: 80px; }
+.shape-fill { fill: var(--bg-light); }
+
+/* MAIN CONTAINER & SECTION SETTINGS */
+.container { padding: 60px 8%; }
+.section-subtitle { color: var(--primary-color); letter-spacing: 2px; font-size: 13px; font-weight: 700; display: block; margin-bottom: 5px; text-align: center; }
+h2 { text-align: center; margin-bottom: 40px; font-size: 32px; }
+
+/* UTS LIST STYLE (Untuk kriteria Hobi/Keahlian) */
+.about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; margin-bottom: 80px; }
+.list-title { font-size: 18px; margin-top: 20px; margin-bottom: 10px; color: var(--primary-color); }
+.uts-skills-list { list-style: none; margin-bottom: 20px; }
+.uts-skills-list li { padding: 8px 0; font-size: 15px; color: #444; display: flex; align-items: center; gap: 10px; }
+.uts-skills-list li i { color: var(--secondary-color); }
+
+.about-cards { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.02); transition: 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.icon { width: 50px; height: 50px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 15px; }
+.blue-icon { background: #e8f0fe; color: #1a73e8; }
+.green-icon { background: #e6f4ea; color: #137333; }
+.pink-icon { background: #fce8e6; color: #c5221f; }
+
+/* GALERI SECTION GRID STYLE */
+.gallery-section { margin-bottom: 80px; }
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+.gallery-item {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 220px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.gallery-overlay {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(108, 92, 231, 0.8);
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0; transition: 0.4s;
+}
+.gallery-overlay h5 { color: white; font-size: 18px; font-weight: 500; }
+.gallery-item:hover img { transform: scale(1.1); }
+.gallery-item:hover .gallery-overlay { opacity: 1; }
+
+/* KONTAK & FOOTER STYLE */
+.contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+.contact-item { display: flex; align-items: center; gap: 15px; text-decoration: none; color: inherit; }
+footer { background: #2d3436; color: #fff; text-align: center; padding: 40px 8% 20px; margin-top: 5px; }
+footer p { font-size: 14px; opacity: 0.8; }
+.social-links { margin: 15px 0; display: flex; justify-content: center; gap: 15px; }
+.social-links a { color: white; opacity: 0.7; font-size: 18px; transition: 0.3s; }
+.social-links a:hover { opacity: 1; color: var(--secondary-color); }
+.scroll-top { color: white; display: inline-block; margin-top: 10px; }
+
+/* RESPONSIVE LAYOUT */
+@media (max-width: 768px) {
+    .hero-content, .about-section { grid-template-columns: 1fr; flex-direction: column-reverse; text-align: center; }
+    .nav-links { display: none; }
+    .hero-image .img-wrapper { margin: 0 auto; }
+    .uts-skills-list li { justify-content: center; }
+}

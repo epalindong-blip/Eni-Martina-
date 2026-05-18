@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPortfolio - UTS Pemrograman Web 1</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">My<span>Portfolio.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#galeri">Galeri</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="theme-toggle" id="theme-toggle">
+            <i class="fas fa-star"></i>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h3>Halo! 👋, saya</h3>
+                <h1>Eni Martina <span class="highlight">Palindong</span></h1>
+                
+                <div class="academic-info">
+                    <p><strong>NIM:</strong> 202512010 </p>
+                    <p><strong>Program Studi:</strong> D3 Komputerisasi Akuntansi</p>
+                </div>
+                <p class="hero-desc">Saya adalah mahasiswa yang memiliki minat besar dalam pengembangan web modern. Saat ini fokus pada Laravel, JavaScript, dan UI/UX Design.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">Download CV <i class="fas fa-download"></i></a>
+                    <a href="#kontak" class="btn btn-outline">Hubungi Saya <i class="far fa-paper-plane"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper">
+                    <img src="Profil.jpeg" alt="Foto Profil Eni Martina Palindong">
+                </div>
+            </div>
+        </div>
+        
+        <div class="custom-shape-divider-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="about-section" id="tentang">
+            <div class="about-text">
+                <span class="section-subtitle">TENTANG SAYA</span>
+                <h2>Mari Kenalan Lebih Jauh!</h2>
+                <p>"Halo! Saya adalah seorang mahasiswa yang sedang menempuh kuliah Pemrograman Web 1. Saya tertarik dengan pengembangan aplikasi berbasis web, desain UI/UX, dan selalu antusias untuk mempelajari teknologi baru."</p>
+                
+                <h3 class="list-title"><i class="fas fa-star"></i> Ringkasan Kompetensi:</h3>
+                <ul class="uts-skills-list">
+                    <li><i class="fas fa-check-circle"></i> Frontend Web Development (HTML5, CSS3, JavaScript)</li>
+                    <li><i class="fas fa-check-circle"></i> Sistem Informasi Akuntansi & Management Data</li>
+                    <li><i class="fas fa-check-circle"></i> Desain Interface Pengguna Modern (Figma UI/UX)</li>
+                </ul>
+            </div>
+            
+            <div class="about-cards">
+                <h3 class="list-title" style="margin-top: 0;"><i class="fas fa-heart"></i> Hobi & Aktivitas Saya:</h3>
+                
+                <div class="card info-card">
+                    <div class="icon blue-icon"><i class="fas fa-broom"></i></div>
+                    <h4>Membersihkan Rumah</h4>
+                    <p>Menjaga kerapian lingkungan kerja membantu meningkatkan fokus belajar koding.</p>
+                </div>
+                
+                <div class="card info-card">
+                    <div class="icon green-icon"><i class="fas fa-utensils"></i></div>
+                    <h4>Memasak</h4>
+                    <p>Eksperimen dengan resep kuliner baru untuk melatih kreativitas dan kesabaran.</p>
+                </div>
+
+                <div class="card info-card">
+                    <div class="icon pink-icon"><i class="fas fa-shopping-bag"></i></div>
+                    <h4>Belanja</h4>
+                    <p>Memenuhi kebutuhan harian serta melatih manajemen finansial yang teratur.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="galeri">
+            <span class="section-subtitle">PORTOFOLIO</span>
+            <h2>Galeri Karya & Aktivitas</h2>
+            <div class="gallery-grid">
+                
+                <div class="gallery-item">
+                    <img src="Galeri 1.jpeg" alt="Galeri Foto 1">
+                    <div class="gallery-overlay"><h5>Galeri 1.jpeg</h5></div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="Galeri 2.jpeg" alt="Galeri Foto 2">
+                    <div class="gallery-overlay"><h5>Galeri 2.jpeg</h5></div>
+                </div>
+                
+                <div class="gallery-item">
+                    <img src="Galeri 3.jpeg" alt="Galeri Foto 3">
+                    <div class="gallery-overlay"><h5>Galeri 3.jpeg</h5></div>
+                </div>
+                
+            </div>
+        </section>
+
+        <div class="bottom-grid">
+            <section class="contact-section" id="kontak">
+                <span class="section-subtitle">KONTAK SAYA</span>
+                <h2>Hubungi Saya</h2>
+                <div class="contact-cards">
+                    <a href="mailto:epalindong@gmail.com" class="card contact-item">
+                        <div class="icon blue-icon"><i class="far fa-envelope"></i></div>
+                        <div>
+                            <h5>Email</h5>
+                            <p>epalindong@gmail.com</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.instagram.com/eniplindong_27" target="_blank" class="card contact-item">
+                        <div class="icon pink-icon"><i class="fab fa-instagram"></i></div>
+                        <div>
+                            <h5>Instagram</h5>
+                            <p>@eniplindong_27</p>
+                        </div>
+                    </a>
+
+                    <a href="#" class="card contact-item">
+                        <div class="icon green-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h5>Lokasi</h5>
+                            <p>Lembah Tompotika</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Eni Martina Palindong | UTS Pemrograman Web 1. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+        <a href="#home" class="scroll-top"><i class="fas fa-arrow-up"></i></a>
+    </footer>
+
+</body>
+</html>
